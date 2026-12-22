@@ -1,20 +1,6 @@
 {
-  "appId": "com.precisionlevel.app",
-  "appName": "Precision Level",
+  "appId": "com.jeff.solitaire",
+  "appName": "Solitaire",
   "webDir": "www",
-  "android": {
-    "allowMixedContent": false,
-    "webContentsDebuggingEnabled": false
-  },
-  "plugins": {
-    "SplashScreen": {
-      "launchShowDuration": 0,
-      "backgroundColor": "#0a0c0f"
-    },
-    "StatusBar": {
-      "style": "Dark",
-      "backgroundColor": "#0a0c0f",
-      "overlaysWebView": true
-    }
-  }
+  "android": { "adjustMarginsForEdgeToEdge": "auto", "backgroundColor": "#141a52" }
 }
